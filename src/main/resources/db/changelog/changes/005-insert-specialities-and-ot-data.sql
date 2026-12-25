@@ -125,9 +125,9 @@ JOIN masters.degrees d
     ON d.code = s.degree_code;
 
 
--- ==========================================
+
 -- 2. OT TECHNICIAN QUALIFICATIONS
--- ==========================================
+
 
 INSERT INTO masters.ot_qualifications (name, code)
 VALUES
@@ -157,9 +157,8 @@ VALUES
 );
 
 
--- ==========================================
 -- 3. OT TECHNICIAN SKILLS
--- ==========================================
+
 
 INSERT INTO masters.ot_skills (name, code)
 VALUES
