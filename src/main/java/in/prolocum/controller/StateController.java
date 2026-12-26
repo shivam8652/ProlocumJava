@@ -1,15 +1,16 @@
 package in.prolocum.controller;
 
-import in.prolocum.dto.lookup.StateResponse;
-import in.prolocum.service.lookup.StateService;
+import java.util.List;
+
 import org.springframework.web.bind.annotation.GetMapping;
 import org.springframework.web.bind.annotation.RequestMapping;
 import org.springframework.web.bind.annotation.RestController;
 
-import java.util.List;
+import in.prolocum.dto.lookup.StateResponse;
+import in.prolocum.service.lookup.StateService;
 
 @RestController
-@RequestMapping("/api/v1/lookups/states")
+@RequestMapping("/api/lookups/states")
 public class StateController {
 
     private final StateService stateService;
@@ -18,7 +19,7 @@ public class StateController {
         this.stateService = stateService;
     }
 
-    @GetMapping
+    @GetMapping(version = "1.0")
     public List<StateResponse> getAllStates() {
         return stateService.getAllActiveStates();
     }

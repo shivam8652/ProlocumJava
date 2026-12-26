@@ -1,14 +1,16 @@
 package in.prolocum.controller;
 
+import java.util.List;
+
+import org.springframework.web.bind.annotation.GetMapping;
+import org.springframework.web.bind.annotation.RequestMapping;
+import org.springframework.web.bind.annotation.RestController;
+
 import in.prolocum.dto.lookup.OtQualificationResponse;
 import in.prolocum.service.lookup.OtQualificationService;
 
-import org.springframework.web.bind.annotation.*;
-
-import java.util.List;
-
 @RestController
-@RequestMapping("/api/v1/lookups/ot-qualifications")
+@RequestMapping("/api/lookups/ot-qualifications")
 public class OtQualificationController {
 
     private final OtQualificationService otQualificationService;
@@ -19,7 +21,7 @@ public class OtQualificationController {
         this.otQualificationService = otQualificationService;
     }
 
-    @GetMapping
+    @GetMapping(version = "1.0")
     public List<OtQualificationResponse> getAllActiveQualifications() {
         return otQualificationService.getAllActiveQualifications();
     }
