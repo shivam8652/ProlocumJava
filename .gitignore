@@ -4,6 +4,9 @@ target/
 !**/src/main/**/target/
 !**/src/test/**/target/
 
+### Configuration files ###
+*.properties
+
 ### STS ###
 .apt_generated
 .classpath
@@ -31,5 +34,3 @@ build/
 
 ### VS Code ###
 .vscode/
-### Configuration files ###
-*.properties
