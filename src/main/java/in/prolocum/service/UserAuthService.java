@@ -5,10 +5,9 @@ import org.springframework.http.ResponseEntity;
 import org.springframework.stereotype.Service;
 import org.springframework.web.client.RestClient;
 import org.springframework.web.util.UriComponentsBuilder;
+
 import tools.jackson.databind.JsonNode;
 import tools.jackson.databind.ObjectMapper;
-
-import java.security.SecureRandom;
 
 @Service
 public class UserAuthService {
@@ -59,9 +58,7 @@ public class UserAuthService {
                 .retrieve()
                 .toEntity(String.class);
 
-        System.out.println("Status: " + response.getStatusCode());
-        System.out.println("Body: " + response.getBody());
-        System.out.println("Headers: " + response.getHeaders());
+
 
         ObjectMapper objectMapper = new ObjectMapper();
 
@@ -70,8 +67,7 @@ public class UserAuthService {
         String responseCode = jsonNode.path("responseCode").asText();
         String responseValue = jsonNode.path("response").asText();
 
-        System.out.println("Response Code: " + responseCode);
-        System.out.println("Response: " + responseValue);
+
 
         return new Integer(responseCode);
 

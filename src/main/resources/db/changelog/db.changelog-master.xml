@@ -13,5 +13,7 @@
     <include file="db/changelog/changes/005-insert-specialities-and-ot-data.sql"/>
     <include file="db/changelog/changes/006-create-professional-profile-tables.sql"/>
     <include file="db/changelog/changes/007-insert-indian-states.sql"/>
+    <include file="db/changelog/changes/008-add-professional-name-fields.sql"/>
+    <include file="db/changelog/changes/009-support-passwordless-users.sql"/>
 
 </databaseChangeLog>
